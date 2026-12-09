@@ -1,20 +1,20 @@
 {
-  "name": "objectpath",
-  "package": "objectpath",
-  "version": "1.0.0",
-  "title": "مكتبة objectpath — مكتبة objectpath للغة APL للغة APL",
-  "description": "مكتبة objectpath للغة APL. كلمات عربية للغة APL تلف حزمة objectpath.",
-  "entry": "objectpath_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "objectpath"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "objectpath"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-objectpath"
+ "name": "objectpath",
+ "package": "objectpath",
+ "version": "1.0.0",
+ "title": "مكتبة objectpath للغة APL",
+ "description": "مكتبة objectpath للغة APL. كلمات عربية للغة APL تلف حزمة objectpath.",
+ "entry": "objectpath_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "objectpath"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "objectpath"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-objectpath"
 }
