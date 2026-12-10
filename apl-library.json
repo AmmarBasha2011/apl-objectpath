@@ -3,7 +3,7 @@
  "package": "objectpath",
  "version": "1.0.0",
  "title": "مكتبة objectpath للغة APL",
- "description": "مكتبة objectpath للغة APL. كلمات عربية للغة APL تلف حزمة objectpath.",
+ "description": "استعلام البيانات شبه المهيكلة بأسماء عربية: المحلّل والتفسير وسطر الأوامر.",
  "entry": "objectpath_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
